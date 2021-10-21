@@ -1,6 +1,6 @@
-# Prototypes
 
 ## Mobile Version
+ * [Home page -> Log In + Register -> Inbox + My places + My Changes](https://xd.adobe.com/view/712d3e58-3e2f-43f8-7583-e035acf44b0c-071c/)
 
 ## Desktop Version
  * [Home page -> Log In + Edit Profile](https://xd.adobe.com/view/40c66580-98f6-4d70-5a2f-a793775ed02f-36f7/)
