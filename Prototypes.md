@@ -1,6 +1,10 @@
 
 ## Mobile Version
- * [Log In flow](https://xd.adobe.com/view/09f5c38e-9b3a-42d8-524e-62700af4db63-7fc4/)
+ * [Log In Flow](https://xd.adobe.com/view/09f5c38e-9b3a-42d8-524e-62700af4db63-7fc4/)
+ * [Registration Flow](https://xd.adobe.com/view/09876626-75bc-45ae-6396-36b9a291d329-7fb6/)
+ * [Messages Flow](https://xd.adobe.com/view/e1676ecd-a043-4a11-79d6-e9ce9fc6bd18-9756/)
+ * [My Places Flow](https://xd.adobe.com/view/b79308ad-dc33-4e38-6391-2ec29c93f29a-c1a2/)
+ * [My Changes Flow](https://xd.adobe.com/view/0a68b705-7d18-439b-5587-c8d2159d5346-7c59/)
 
 ## Desktop Version
  * [Home page -> Log In + Edit Profile](https://xd.adobe.com/view/40c66580-98f6-4d70-5a2f-a793775ed02f-36f7/)
