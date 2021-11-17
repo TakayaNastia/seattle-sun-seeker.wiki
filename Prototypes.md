@@ -5,7 +5,7 @@
  * [Messages Flow](https://xd.adobe.com/view/e1676ecd-a043-4a11-79d6-e9ce9fc6bd18-9756/)
  * [My Places Flow](https://xd.adobe.com/view/b79308ad-dc33-4e38-6391-2ec29c93f29a-c1a2/)
  * [My Changes Flow](https://xd.adobe.com/view/0a68b705-7d18-439b-5587-c8d2159d5346-7c59/)
- * [My Places Hourly Scale](https://us04web.zoom.us/j/74234359556?pwd=N0ZqeHdLbFF4NkUvL2wvbVFaK1NWQT09)
+ * [My Places Hourly Scale](https://xd.adobe.com/view/cbc656dc-5696-47c2-7162-7fb9157041b9-bdf7/)
 
 ## Desktop Version
  * [Home page -> Log In + Edit Profile](https://xd.adobe.com/view/40c66580-98f6-4d70-5a2f-a793775ed02f-36f7/)
