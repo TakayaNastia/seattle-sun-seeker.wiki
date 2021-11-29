@@ -15,3 +15,8 @@
  * [Places -> Add place](https://xd.adobe.com/view/5dbe40f5-ef07-405e-6517-bb589129fce7-2b8f/)
  * [Places -> Messages + My Places + My Changes](https://xd.adobe.com/view/434b28c5-4858-4c92-4079-ee2eafff8584-357a/)
  * [Home Page -> Places -> FAQ + Contact Us](https://xd.adobe.com/view/e485951f-1825-4b57-4e01-21ff9fe25817-92b4/)
+
+
+## Icons
+
+ * [Navigation and Weather Filter Icons](https://drive.google.com/drive/folders/1da26R2rdAKZOEtKM9GpbcUt5TMo1Mtv4?usp=sharing)
